@@ -4,7 +4,7 @@ La página que reúne mis juegos: https://tamboldt.github.io
 
 - [De este año no pasa](https://de-este-anio-no-pasa.tamboldt.workers.dev/)
 - [Sí cabe](https://si-cabe.tamboldt.workers.dev/)
-- [Fuga](https://claude.ai/artifact/WejqP2bJCczq1FUgqy2YtT)
+- [Fuga](https://fuga.tamboldt.workers.dev/)
 
 HTML y CSS, sin compilar. GitHub Pages publica lo que llega a `main`.
 
