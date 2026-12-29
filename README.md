@@ -8,6 +8,6 @@ La página que reúne mis juegos: https://tamboldt.github.io
 
 HTML y CSS, sin compilar. GitHub Pages publica lo que llega a `main`.
 
-Para agregar un juego: un retrato cuadrado en `img/`, un bloque `<a class="juego">` en `index.html` y sus colores en `estilo.css`. La imagen que sale en el chat es `img/previa.jpg` (1200 × 630); si cambia, ponerle `?v=2` a su dirección en `index.html` para que WhatsApp pida la nueva.
+Para agregar un juego: un retrato cuadrado en `img/`, un bloque `<a class="juego">` en `index.html` y sus colores en `estilo.css`. La imagen que sale en el chat es `img/previa.jpg` (1200 × 630); si cambia, subirle el número a `?v=2` en su dirección en `index.html` para que WhatsApp pida la nueva.
 
 La letra es Gabarito, con licencia SIL OFL 1.1.
