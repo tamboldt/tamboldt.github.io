@@ -48,7 +48,7 @@ main { display: grid; gap: 12px; }
   transition: transform .15s ease-out;
 }
 .anio { --fondo: #1f1746; --letra: #fff; --boton: #d3222a; --enBoton: #fff; }
-.cabe { --fondo: #e0a92a; --letra: #2a1409; --boton: #1f7a4a; --enBoton: #fff; }
+.cabe { --fondo: #bfd3da; --letra: #1d2733; --boton: #a3195b; --enBoton: #fff; }
 .fuga { --fondo: #a9d8bd; --letra: #10321f; --boton: #1c55b5; --enBoton: #fff; }
 
 .juego img { width: 100%; height: 100%; min-height: 0; object-fit: cover; }
