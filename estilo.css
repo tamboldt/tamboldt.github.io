@@ -49,6 +49,7 @@ main { display: grid; gap: 12px; }
 }
 .anio { --fondo: #1f1746; --letra: #fff; --boton: #d3222a; --enBoton: #fff; }
 .cabe { --fondo: #bfd3da; --letra: #1d2733; --boton: #a3195b; --enBoton: #fff; }
+.sim  { --fondo: #f3c9a5; --letra: #2b1d1a; --boton: #17523a; --enBoton: #fff; }
 .fuga { --fondo: #a9d8bd; --letra: #10321f; --boton: #1c55b5; --enBoton: #fff; }
 
 .juego img { width: 100%; height: 100%; min-height: 0; object-fit: cover; }
@@ -56,6 +57,7 @@ main { display: grid; gap: 12px; }
 .juego div { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 14px 16px; }
 .juego h2 { font-size: 1.375rem; font-weight: 700; line-height: 1.1; }
 .juego p { margin: 4px 0 10px; font-size: .9375rem; line-height: 1.3; }
+.pais { margin-top: 2px; font-size: .875rem; font-weight: 600; }
 .jugar {
   padding: 6px 16px;
   border-radius: 99px;
@@ -67,16 +69,20 @@ main { display: grid; gap: 12px; }
 .juego:active { transform: scale(.98); }
 .juego:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
 
-@media (min-width: 860px) {
+/* De dos en dos en tableta; las cuatro en fila cuando hay ancho */
+@media (min-width: 760px) {
   body { gap: 32px; padding-inline: 40px; }
-  header, main, footer { max-width: 1040px; }
+  header, main, footer { max-width: 1160px; }
   h1 { font-size: 2.75rem; }
   header p { font-size: 1.1875rem; }
-  main { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  main { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+}
+@media (min-width: 1080px) {
+  main { grid-template-columns: repeat(4, 1fr); }
   .juego { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .juego img { height: auto; aspect-ratio: 1; }
-  .juego div { justify-content: flex-start; padding: 20px 22px 24px; }
-  .juego h2 { font-size: 1.625rem; }
+  .juego div { justify-content: flex-start; padding: 18px 20px 22px; }
+  .juego h2 { font-size: 1.5rem; }
   .juego p { font-size: 1.0625rem; margin-bottom: 18px; }
   .jugar { margin-top: auto; }
 }
